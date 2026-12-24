@@ -1,11 +1,13 @@
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aakashluharpanchal/Aakashluharpanchal/main/brand/mark-dark.png"><img src="https://raw.githubusercontent.com/Aakashluharpanchal/Aakashluharpanchal/main/brand/mark-light.png" width="64" alt=""></picture></p>
+
 # Robot Process Studio
 
-![Version](https://img.shields.io/badge/version-0.1.0-blue)
+![Version](https://img.shields.io/badge/version-0.1.0-0275fa)
 ![ROS 2](https://img.shields.io/badge/ROS%202-Lyrical-22314E)
 ![Source](https://img.shields.io/badge/source-private%2C%20on%20request-lightgrey)
 
-**From a part's CAD file to an unattended shift of finished parts, on
-industrial robots.**
+**From a CAD file to a shift of finished parts.** By
+[Aakash Luharpanchal](https://github.com/Aakashluharpanchal), robotics engineer.
 
 Robot Process Studio is software for robotic surface finishing and
 assembly: polishing, sanding, deburring, drilling, pick-and-place and more.
@@ -394,3 +396,7 @@ Copyright © 2026 Aakash Luharpanchal. All rights reserved. The text
 and images in this repository may be viewed and linked, but not copied or
 reused without permission. The open-source parts above have their own
 licences.
+
+---
+
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aakashluharpanchal/Aakashluharpanchal/main/brand/mark-dark.png"><img src="https://raw.githubusercontent.com/Aakashluharpanchal/Aakashluharpanchal/main/brand/mark-light.png" width="14" alt=""></picture> <b>Aakash Luharpanchal</b> · robotics engineer · maker of <a href="https://github.com/Aakashluharpanchal/robot-process-studio">Robot Process Studio</a> · <a href="https://aakashluharpanchal.github.io">aakashluharpanchal.github.io</a></sub>
